@@ -1,2 +1,3 @@
-Welcome to the bmw-dash wiki!
+####  This is sample screenshot from application
+
 ![](http://canbus.pl/stuff/bmwdashscreenshot.jpg)
