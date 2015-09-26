@@ -1,2 +1,2 @@
 Welcome to the bmw-dash wiki!
-![](http://canbus.pl/stuff/bmwdashscreen.jpg)
+![](http://canbus.pl/stuff/bmwdashscreenshot.jpg)
