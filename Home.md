@@ -1,11 +1,7 @@
 ####  How to build
-Windows:
+Windows/Linux:
 
 Just launch this project with Android Studio and set correct paths of SDK before starting the build.
-
-Linux:
-
-[TBD]
 
 ####  How to install
 
