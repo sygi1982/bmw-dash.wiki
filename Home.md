@@ -12,7 +12,7 @@ Tested on:
 * Sansung Galaxy S4
 * Samsung Galaxy Note4
 
-`adb install dash/build/apk/dash-debug-unaligned.apk`
+`adb install dash/build/outputs/apk/dash-release-unaligned.apk`
 
 ####  This is sample screenshot from application
 
