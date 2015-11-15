@@ -5,7 +5,12 @@ Just launch this project with Android Studio and set correct paths of SDK before
 
 ####  How to install
 
-Use prebuilt app binary. Suitable for xhdpi & xxhdpi devices. Tested on Nexus 7 v2 and Sansung Galaxy S4.
+Use prebuilt app binary. Suitable for xhdpi & xxhdpi devices. 
+
+Tested on 
+* Nexus 7 v2 
+* Sansung Galaxy S4
+* Samsung Galaxy Note4
 
 `adb install dash/build/apk/dash-debug-unaligned.apk`
 
