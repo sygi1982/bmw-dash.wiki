@@ -7,7 +7,7 @@ Just launch this project with Android Studio and set correct paths of SDK before
 
 Use prebuilt app binary. Suitable for xhdpi & xxhdpi devices. 
 
-Tested on 
+Tested on: 
 * Nexus 7 v2 
 * Sansung Galaxy S4
 * Samsung Galaxy Note4
